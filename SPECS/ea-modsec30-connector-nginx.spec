@@ -1,6 +1,6 @@
 Name: ea-modsec30-connector-nginx
 Summary: NGINX connector for ModSecurity v3.0
-Version: 1.0.5
+Version: 1.0.6
 # Doing release_prefix this way for Release allows for OBS-proof versioning, See EA-4544 for more details
 %define release_prefix 1
 Release: %{release_prefix}%{?dist}.cpanel
@@ -130,6 +130,9 @@ touch /etc/apache2/conf.d/modsec/modsec2.user.conf
 %attr(0755,root,root) %{_libdir}/nginx/modules/ngx_http_modsecurity_module.so
 
 %changelog
+* Tue Dec 22 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.0.6-1
+- EA-13718: Update ea-modsec30-connector-nginx from v1.0.5 to v1.0.6
+
 * Tue Dec 15 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.0.5-1
 - EA-13711: Update ea-modsec30-connector-nginx from v1.0.4 to v1.0.5
 
