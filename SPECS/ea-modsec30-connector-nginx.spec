@@ -131,7 +131,7 @@ touch /etc/apache2/conf.d/modsec/modsec2.user.conf
 
 %changelog
 * Tue Dec 22 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.0.6-1
-- EA-13718: Update ea-modsec30-connector-nginx from v1.0.5 to v1.0.6
+- EA-13718: Update ea-modsec30-connector-nginx from v1.0.5 to v1.0.6 (GHSA-9f3j-c4wv-h6jg, GHSA-9mwg-4g8r-7jrf)
 
 * Tue Dec 15 2026 EA4 Update Bot <cory.mcintire@webpros.com> - 1.0.5-1
 - EA-13711: Update ea-modsec30-connector-nginx from v1.0.4 to v1.0.5
